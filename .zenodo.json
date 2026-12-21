@@ -1,0 +1,22 @@
+{
+  "title": "Axiom of Choice and Complementation: A Depth-Stratified Formalization of Diaconescu's Theorem in Lean 4",
+  "upload_type": "software",
+  "description": "We present a depth-stratified formalization and dependency audit of Radu Diaconescu's 1975 theorem (Axiom of Choice and Complementation, Proc. Amer. Math. Soc. 51, 176-178) in Lean 4, establishing that any intuitionistic model of set theory (an elementary topos E, D_12) satisfying the Axiom of Choice (AC, A_4) must be classical (P_5, Topos.boolean_of_choice). Grounded in the Mathlib4 library, the categorical specification traces every proof step through an explicit dependency hierarchy built from 17 categorical and topos-theoretic definitions (D_1-D_17), 5 foundational axioms (A_1-A_5), 4 primitive topos constants (C_1-C_4), and 16 typed inference rules and lemmas (I_1-I_16) across three thematic strata: (1) topos subobject disjointness (D_15), coequalizer pushout-pullback squares (D_9, D_6), and universal coproduct decompositions (P_1-P_3); (2) the main equivalence between split coequalizers of non-intersecting monomorphisms and Boolean complementation (D_16), together with Diaconescu's Theorem (P_4-P_5); and (3) the topological sheaf specialization showing that AC in Sh(T) (D_13) forces every open set in T to be clopen (P_6). To isolate kernel-level axiom dependencies (A_1, A_2, A_3) without external library overhead, the Appendix provides a self-contained, zero-sorry Lean 4 verification script (DiaconescuTheorem) formalizing the internal type-theoretic model of the theorem, accompanied by an open-source Lake repository with continuous integration at repository. All definitions, axioms, inference steps, theorem statements, and proof derivations are organized as a hyperlinked, verifiable proof dependency graph.",
+  "creators": [
+    {
+      "name": "Brahimi, Mahdi Tahar",
+      "affiliation": "University of Mohamed Boudiaf of M'sila, Algeria"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "elementary topos",
+    "Axiom of Choice",
+    "Diaconescu's theorem",
+    "Boolean topos",
+    "proof dependency graph"
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open"
+}

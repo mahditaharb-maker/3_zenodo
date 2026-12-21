@@ -1,0 +1,13 @@
+name: Lean 4 CI
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - name: Enforce zero sorrys
+        run: lake env lean -DwarningAsError=true DiaconescuTheorem.lean

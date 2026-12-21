@@ -8,4 +8,5 @@ build/
 *.out
 *.toc
 *.synctex.gz
+*.lnk
 __pycache__/
